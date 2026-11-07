@@ -70,6 +70,7 @@ guest 能不能免費，關鍵在**發卡銀行給的 Priority Pass 方案**，�
 ## 如果你也想這樣用
 
 - 這篇的規則以 **Priority Pass 官方頁**為準，出發前自己再點開看一次：[Homee Kitchen（TPE10D）](https://www.prioritypass.com/zh-Hant-TW/lounges/taiwan-region/taiwan-taoyuan-international/tpe10d-homee-kitchen)
+- 桃園機場全部 6 個 Priority Pass 據點（兩間 Homee Kitchen、環亞、東方宇逸）的營業時間與入場條件，我整理在 [PPS Lounge 桃園機場頁](https://pps-lounge.vercel.app/airport/tpe/?utm_source=blog&utm_medium=article&utm_campaign=trial)，出發前一次看完
 - guest 收不收費，看你的**發卡銀行**，不是看餐廳
 - 點餐前要出示**會員卡＋當天的登機證**
 - 我那天沒補差額、不用等、HSBC 帳單也沒出現費用，是 **7/30 當天的狀況**，不保證每張卡、每次都一樣

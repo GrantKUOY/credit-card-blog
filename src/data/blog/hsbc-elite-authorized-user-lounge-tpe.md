@@ -144,6 +144,6 @@ _黃圈圈起來的就是鯊魚煙——貴賓室出現台式黑白切。_
 
 貴賓室是 HSBC Elite 的亮點之一，但年費 $495 值不值，要整張卡一起算——$400 旅遊 credit 怎麼吃、Retention Offer 怎麼談，我在[HSBC Elite 完整評測](/posts/hsbc-us-elite-card-review)裡算給你看。申請路線（台灣人、免 SSN）則在[《沒有ITIN/SSN、沒有美國地址，我怎麼申到美國信用卡》](/posts/hsbc-us-elite-application-from-taiwan)。
 
-至於「我的機場有哪些 Priority Pass 貴賓室、哪間值得去」——我正在做一個中文查詢工具，之後找機會另外公開，先賣個關子。
+至於「我的機場有哪些 Priority Pass 貴賓室、哪間值得去」——我做的中文查詢工具已經上線了：[PPS Lounge](https://pps-lounge.vercel.app/?utm_source=blog&utm_medium=article&utm_campaign=trial)，把 Priority Pass 全球 1,754 個據點整理成中文，營業時間、設施、入場條件和查證日期都標在上面；桃園機場的 6 個據點在 [桃園機場頁](https://pps-lounge.vercel.app/airport/tpe/?utm_source=blog&utm_medium=article&utm_campaign=trial)。資料有誤或現況不同，站上每個據點都有回報入口，歡迎幫我抓錯。
 
 後續我也會把「副卡策略」整個展開：哪些美卡的副卡值得辦、$0 副卡到底能延伸哪些權益給家人，以及 HSBC 美國卡與新加坡 World Elite 的配置差異。有實際使用其他海外信用卡副卡貴賓室權益的人，也歡迎分享資料點。
